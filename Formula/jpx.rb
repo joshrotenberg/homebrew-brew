@@ -1,24 +1,24 @@
 class Jpx < Formula
   desc "JMESPath CLI with 400+ extended functions - a powerful jq alternative"
   homepage "https://github.com/joshrotenberg/jpx"
-  version "0.8.0"
+  version "0.8.1"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/joshrotenberg/jpx/releases/download/jpx-v0.8.0/jpx-aarch64-apple-darwin.tar.xz"
-      sha256 "b98a5a20d6fe0f2c94275878ea7edf5e2a336aebccbd56c1ece691c932b0bc11"
+      url "https://github.com/joshrotenberg/jpx/releases/download/jpx-v0.8.1/jpx-aarch64-apple-darwin.tar.xz"
+      sha256 "74a2c381e0548b67aa645f9d4e1d7d17a279727af15199b6b2f9a4abcba7d48b"
     end
     on_intel do
-      url "https://github.com/joshrotenberg/jpx/releases/download/jpx-v0.8.0/jpx-x86_64-apple-darwin.tar.xz"
-      sha256 "286bf32d4a24efe8bcf16e923d12a1e890682352153ed508db76479844fbf8ec"
+      url "https://github.com/joshrotenberg/jpx/releases/download/jpx-v0.8.1/jpx-x86_64-apple-darwin.tar.xz"
+      sha256 "6d2eb19f704a317f83e1915d93204310969a3b00bffd69000ca934d862ba344c"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/joshrotenberg/jpx/releases/download/jpx-v0.8.0/jpx-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "d100a0b97d3624d3820f3fff978f3815950411cd12031147dde54f2d03c9e17a"
+      url "https://github.com/joshrotenberg/jpx/releases/download/jpx-v0.8.1/jpx-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "946fb2f9cbf38d1fe06455815cf28fda294ad75348950d180d2810396e5ef311"
     end
   end
 
