@@ -1,25 +1,25 @@
 class McpRepl < Formula
   desc "Interactive MCP client that turns a server's surface into terminal commands"
   homepage "https://github.com/joshrotenberg/mcp-repl"
-  version "0.5.2"
+  version "0.5.3"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/joshrotenberg/mcp-repl/releases/download/v0.5.2/mcp-repl-aarch64-apple-darwin.tar.gz"
-      sha256 "eca0741fffaf0bb9c125a337f95cba9f6fee12f8613ea703b775f70081f9b5f1"
+      url "https://github.com/joshrotenberg/mcp-repl/releases/download/v0.5.3/mcp-repl-aarch64-apple-darwin.tar.gz"
+      sha256 "0984cdc810a9f214564bd64cbce34653237d9b76ef5e7a0e331b0998154a8fc2"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/joshrotenberg/mcp-repl/releases/download/v0.5.2/mcp-repl-x86_64-apple-darwin.tar.gz"
-      sha256 "10b031c0d85a7a5419da0a21347f79c4ba9b33dc316faf559346ae79f6a514a2"
+      url "https://github.com/joshrotenberg/mcp-repl/releases/download/v0.5.3/mcp-repl-x86_64-apple-darwin.tar.gz"
+      sha256 "71d4cec2a992ae42d2ad4c7e4623073463f00c1baf0b57ce35a2395ec1c92711"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/joshrotenberg/mcp-repl/releases/download/v0.5.2/mcp-repl-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "5ae8074284b02453d7ffa903219e64b8bb2f4705c89723cb1d572086cb106001"
+      url "https://github.com/joshrotenberg/mcp-repl/releases/download/v0.5.3/mcp-repl-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "0a11a8e6fbb33b7a9fd5afcc4ed9f47071f0d58a76bf8ebd12c9046015a75ec8"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/joshrotenberg/mcp-repl/releases/download/v0.5.2/mcp-repl-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "4fb72e16ae182bb076174af373c183bd0812e9ee6c83258dc54fe72175371a7b"
+      url "https://github.com/joshrotenberg/mcp-repl/releases/download/v0.5.3/mcp-repl-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "4e80dcd20b3a7e9f7e0ad17b7f821d80dc9fa2746e57c0e40ea7d2cff2123584"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
