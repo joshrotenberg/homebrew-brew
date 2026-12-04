@@ -1,25 +1,25 @@
 class McpProxy < Formula
   desc "Tower-native MCP gateway for aggregating backends with auth, resilience, and observability"
   homepage "https://github.com/joshrotenberg/mcp-proxy"
-  version "0.6.0"
+  version "0.10.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/joshrotenberg/mcp-proxy/releases/download/v0.6.0/mcp-proxy-aarch64-apple-darwin.tar.xz"
-      sha256 "26e98ee123dd5887587bdcd82092995721bed1dd956ecd0274b61d56e91a45e5"
+      url "https://github.com/joshrotenberg/mcp-proxy/releases/download/v0.10.1/mcp-proxy-aarch64-apple-darwin.tar.xz"
+      sha256 "93c3fe90375ef07eab239939b510aba0ccef745be206c4460b8c786d723dd0bc"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/joshrotenberg/mcp-proxy/releases/download/v0.6.0/mcp-proxy-x86_64-apple-darwin.tar.xz"
-      sha256 "56797e1381fe5af6dcef33ecaaff546be455379ce192680e2c640d1beec8932d"
+      url "https://github.com/joshrotenberg/mcp-proxy/releases/download/v0.10.1/mcp-proxy-x86_64-apple-darwin.tar.xz"
+      sha256 "d068af9dfd3bd9ad95f26a898722f5db080ac493217bc3b35d7e736452c6ee64"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/joshrotenberg/mcp-proxy/releases/download/v0.6.0/mcp-proxy-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "a8c1a98b49885c2a7835f1ca34253d70967a235c9946bd0435cc25941b52b22e"
+      url "https://github.com/joshrotenberg/mcp-proxy/releases/download/v0.10.1/mcp-proxy-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "c8bfd87283a2df64c3abb581361225395ce34feea21649f2bf46b1b73b29903c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/joshrotenberg/mcp-proxy/releases/download/v0.6.0/mcp-proxy-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "7f05ed358d1866feca6704b52f0d8e8610c2c7b587eced489838771a5400c09b"
+      url "https://github.com/joshrotenberg/mcp-proxy/releases/download/v0.10.1/mcp-proxy-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "319d113a4493f7385d70bc99980e6947447ba52eb6baf44ee22b9110efdb5c42"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
