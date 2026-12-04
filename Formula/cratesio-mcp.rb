@@ -1,25 +1,25 @@
 class CratesioMcp < Formula
   desc "MCP server for querying crates.io - the Rust package registry"
   homepage "https://github.com/joshrotenberg/cratesio-mcp"
-  version "0.6.1"
+  version "0.7.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/joshrotenberg/cratesio-mcp/releases/download/v0.6.1/cratesio-mcp-aarch64-apple-darwin.tar.xz"
-      sha256 "f9aedeee7018214cfd424659a29236575179a334579d6c1b78162d3c661d5cb8"
+      url "https://github.com/joshrotenberg/cratesio-mcp/releases/download/v0.7.0/cratesio-mcp-aarch64-apple-darwin.tar.xz"
+      sha256 "d7dc3e346ec1d9ab0969d82785b647aa02ee3d214d5932ed8fcd87e59c19575d"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/joshrotenberg/cratesio-mcp/releases/download/v0.6.1/cratesio-mcp-x86_64-apple-darwin.tar.xz"
-      sha256 "de58b5f203f24c4570adf4a14262cac983ce5d4da51d0756da483bf2cb314eab"
+      url "https://github.com/joshrotenberg/cratesio-mcp/releases/download/v0.7.0/cratesio-mcp-x86_64-apple-darwin.tar.xz"
+      sha256 "3760d0f04eb6bfb35912cd6f40dc86c3f4b6a57663ebb3622250224a1cfb64b1"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/joshrotenberg/cratesio-mcp/releases/download/v0.6.1/cratesio-mcp-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "a61275837a22c839c7f525d22b7c39e71beb00ddf776da777a7e7f8420eea921"
+      url "https://github.com/joshrotenberg/cratesio-mcp/releases/download/v0.7.0/cratesio-mcp-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "d779bf0d8cbaf577238b42c480ba51dd30e87e8851ccd4e9406bacf3dc0b1877"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/joshrotenberg/cratesio-mcp/releases/download/v0.6.1/cratesio-mcp-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "dce9fd036d21c678cc7618d65abd7a473e968fc4a9bf27382ab53be15bca4505"
+      url "https://github.com/joshrotenberg/cratesio-mcp/releases/download/v0.7.0/cratesio-mcp-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "276ba99de346266dadbf32ca0a4154032c3bb1944d6246a38ef0ee72cb639f92"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
